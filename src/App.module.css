@@ -1,0 +1,17 @@
+@reference "./index.css";
+
+.mainHeading {
+  @apply md:text-4xl sm:text-3xl text-2xl font-bold;
+}
+
+.subHeading {
+  @apply sm:text-base text-sm text-muted-foreground;
+}
+
+.sectionHeading {
+  @apply text-base sm:text-lg text-foreground font-semibold;
+}
+
+.sectionContent {
+  @apply text-sm sm:text-sm text-muted-foreground;
+}
