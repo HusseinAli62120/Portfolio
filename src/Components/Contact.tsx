@@ -27,7 +27,7 @@ export default function Contact() {
             Get In Touch
           </h6>
           {/* Content */}
-          <p className={styles.sectionContent}>
+          <p className={`${styles.sectionContent} text-center`}>
             For any opportunities, suggestions or collaborations, feel free to
             reach out.
           </p>
