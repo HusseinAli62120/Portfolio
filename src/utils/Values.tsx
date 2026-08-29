@@ -138,6 +138,30 @@ export const Icons = {
     </svg>
   ),
 
+  Vue: () => (
+    <svg
+      role="img"
+      fill="#4FC08D"
+      viewBox="0 0 24 24"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <title>Vue.js</title>
+      <path d="M24,1.61H14.06L12,5.16,9.94,1.61H0L12,22.39ZM12,14.08,5.16,2.23H9.59L12,6.41l2.41-4.18h4.43Z" />
+    </svg>
+  ),
+
+  Nuxt: () => (
+    <svg
+      role="img"
+      fill="#00DC82"
+      viewBox="0 0 24 24"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <title>Nuxt</title>
+      <path d="M13.4642 19.8295h8.9218c.2834 0 .5618-.0723.8072-.2098a1.5899 1.5899 0 0 0 .5908-.5732 1.5293 1.5293 0 0 0 .216-.783 1.529 1.529 0 0 0-.2167-.7828L17.7916 7.4142a1.5904 1.5904 0 0 0-.5907-.573 1.6524 1.6524 0 0 0-.807-.2099c-.2833 0-.5616.0724-.807.2098a1.5904 1.5904 0 0 0-.5907.5731L13.4642 9.99l-2.9954-5.0366a1.5913 1.5913 0 0 0-.591-.573 1.6533 1.6533 0 0 0-.8071-.2098c-.2834 0-.5617.0723-.8072.2097a1.5913 1.5913 0 0 0-.591.573L.2168 17.4808A1.5292 1.5292 0 0 0 0 18.2635c-.0001.2749.0744.545.216.783a1.59 1.59 0 0 0 .5908.5732c.2454.1375.5238.2098.8072.2098h5.6003c2.219 0 3.8554-.9454 4.9813-2.7899l2.7337-4.5922L16.3935 9.99l4.3944 7.382h-5.8586ZM7.123 17.3694l-3.9083-.0009 5.8586-9.8421 2.9232 4.921-1.9572 3.2892c-.7478 1.1967-1.5972 1.6328-2.9163 1.6328z" />
+    </svg>
+  ),
+
   tailwindcss: () => (
     <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg" fill="#000000">
       <g id="SVGRepo_bgCarrier" strokeWidth="0"></g>
@@ -417,6 +441,18 @@ export const Icons = {
     </svg>
   ),
 
+  Drizzle: () => (
+    <svg
+      role="img"
+      fill="#C5F74F"
+      viewBox="0 0 24 24"
+      xmlns="http://www.w3.org/2000/svg"
+    >
+      <title>Drizzle</title>
+      <path d="M5.353 11.823a1.036 1.036 0 0 0-.395-1.422 1.063 1.063 0 0 0-1.437.399L.138 16.702a1.035 1.035 0 0 0 .395 1.422 1.063 1.063 0 0 0 1.437-.398l3.383-5.903Zm11.216 0a1.036 1.036 0 0 0-.394-1.422 1.064 1.064 0 0 0-1.438.399l-3.382 5.902a1.036 1.036 0 0 0 .394 1.422c.506.283 1.15.104 1.438-.398l3.382-5.903Zm7.293-4.525a1.036 1.036 0 0 0-.395-1.422 1.062 1.062 0 0 0-1.437.399l-3.383 5.902a1.036 1.036 0 0 0 .395 1.422 1.063 1.063 0 0 0 1.437-.399l3.383-5.902Zm-11.219 0a1.035 1.035 0 0 0-.394-1.422 1.064 1.064 0 0 0-1.438.398l-3.382 5.903a1.036 1.036 0 0 0 .394 1.422c.506.282 1.15.104 1.438-.399l3.382-5.902Z" />
+    </svg>
+  ),
+
   firebase: () => (
     <svg
       viewBox="-47.5 0 351 351"
@@ -615,10 +651,16 @@ export const officialSites: Record<string, string> = {
 // Projects
 export const projects: Project[] = [
   {
+    title: "Media Shelf",
+    description:
+      "A Full-Stack web application built using Nuxt & Drizzle ORM. Fully enabling users to search for films and tv shows, track what they watch, add favorites, get recommendations, and much more.",
+    link: "https://iii-media-shelf.vercel.app",
+  },
+  {
     title: "Kanban Board",
     description:
       "A full-stack app with drag-and-drop workflows, realtime updates and responsive UI. Built using React, NodeJs and Prisma.",
-    link: "https://kanban-board-tawny-kappa.vercel.app/",
+    link: "",
   },
   {
     title: "Quiz App",
@@ -645,14 +687,14 @@ export const work: WorkExperience[] = [
   {
     title: "Backend Developer",
     company: "Al-Habbar Technologies",
-    duration: "July-September 2025",
+    duration: "September-December 2025",
     description:
       "Developed backend infrastructure and APIs using expressJs, Prisma and PostgreSQL while performing regular maintenance and updates on the existing codebase.",
   },
   {
     title: "Full-Stack Developer",
     company: "WenkGps",
-    duration: "October-November 2025",
+    duration: "August-September 2025",
     description:
       "Developed a full-stack responsive application using React, Node, and MySQL to document issues and their solutions.",
   },
