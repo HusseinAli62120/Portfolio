@@ -165,6 +165,7 @@
 
 * {
   scrollbar-width: thin;
+  scrollbar-color: var(--color-muted-foreground) transparent;
 }
 
 ::view-transition-old(root),

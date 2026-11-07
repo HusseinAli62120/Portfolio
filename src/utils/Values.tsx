@@ -651,6 +651,11 @@ export const officialSites: Record<string, string> = {
 // Projects
 export const projects: Project[] = [
   {
+    title: "Typo",
+    description: "A Vue application to measure and improve your typing speed.",
+    link: "https://iv-typo.vercel.app/",
+  },
+  {
     title: "Media Shelf",
     description:
       "A Full-Stack web application built using Nuxt & Drizzle ORM. Fully enabling users to search for films and tv shows, track what they watch, add favorites, get recommendations, and much more.",
